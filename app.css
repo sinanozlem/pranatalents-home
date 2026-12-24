@@ -26,9 +26,10 @@ h2{font-size:27px;line-height:1.15;letter-spacing:-.01em;margin:0 0 8px;text-wra
 .pic{display:block;margin-top:auto}.pic img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
 .shifts .pic,.shifts .deep{grid-column:1/-1}
 .deep{margin-top:18px;font-size:15px}.deep b{display:block;margin-bottom:2px}.deep a{display:inline-block;padding:6px 0;margin-right:18px}
+.flat header{padding-bottom:36px}.flat main.in{margin-top:0}.flat .tools,.flat .ex{display:none}.flat .kits{padding-top:44px}
 .ex{font-size:14px;color:#55606B;margin:14px 0 0}
 .kits{padding-top:64px}.kits>p{max-width:42em;margin:0 0 24px}.kits h2{font-size:36px}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
+.pair{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:32px 20px}
 .kit img{display:block;width:100%;height:auto;border-radius:14px;margin-bottom:18px}.kit h3{font-size:22px;margin:0 0 6px}.kit p{margin:0 0 14px}
 .kit .btn{background:var(--ink);color:#fff}.kit .btn:hover{background:var(--blue)}
 .kits>.store{margin:32px 0 0;font-weight:600}

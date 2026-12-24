@@ -10,6 +10,7 @@
     btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.cat === cat));
     cards.forEach(c => { c.hidden = !!cat && c.dataset.cat !== cat; });
     $('.tools').classList.toggle('one', document.querySelectorAll('.tool:not([hidden])').length === 1);
+    document.body.classList.toggle('flat', !on && !document.querySelector('.tool:not([hidden])'));  // yalnızca Excel seti olan kategori
     $('.kits').hidden = !document.querySelector('.kit:not([hidden])');
     res.hidden = !on; show.hidden = on; $('#clr').hidden = !q.value;
     msg.textContent = '';
