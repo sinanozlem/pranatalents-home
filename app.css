@@ -5,6 +5,7 @@
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 Figtree,system-ui,"Segoe UI",Arial,sans-serif;overflow-x:clip}
 .in{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
 a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.other{background:var(--ink);font-size:15px;line-height:1.4}.other .in{display:flex;flex-wrap:wrap;gap:0 32px;padding-top:4px;padding-bottom:4px}.other a{color:#fff;padding:7px 0;text-underline-offset:3px}.other a:hover{color:var(--sun)}
 header{background:var(--sun);padding-bottom:150px}
 .bar{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-top:14px}
 .brand{font-weight:800;font-size:20px;text-decoration:none;margin-right:auto;padding:8px 0}
